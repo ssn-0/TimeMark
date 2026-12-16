@@ -10,6 +10,14 @@
 | -------------------------------- | --------------------------------------------- | --------------------------------- |
 | ![首页](docs/screenshots/home.png) | ![生日详情](docs/screenshots/detail-birthday.png) | ![长河](docs/screenshots/river.png) |
 
+## 下载安装
+
+到 [Releases](https://github.com/ssn-0/TimeMark/releases/latest) 下载最新安装包 `TimeMark-1.0-debug.apk`，传到手机后直接安装即可：
+
+- 系统要求：Android 8.0（API 26）及以上
+- 当前为 debug 签名版本，适合直接侧载体验；安装时请允许「安装未知来源应用」
+- 安装包仅随 Release 发布，不提交到源码仓库
+
 ## 功能特性
 
 ### 节点类型与时间
