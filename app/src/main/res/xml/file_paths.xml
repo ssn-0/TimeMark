@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 时光长图保存在 App 私有目录 files/posters/ 下，仅通过 FileProvider 分享 -->
+    <files-path
+        name="posters"
+        path="posters/" />
+</paths>

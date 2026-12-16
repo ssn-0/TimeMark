@@ -1,0 +1,22 @@
+# Gradle / 构建产物
+.gradle/
+.kotlin/
+build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# 本机配置（Android SDK 路径等）
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 工作区与设计源文件
+.workbuddy/
+*.miora
